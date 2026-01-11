@@ -1,0 +1,140 @@
+.container {
+  position: relative;
+  text-align: center;
+  margin-top: 50px;
+}
+
+
+
+/* Rest of your existing CSS rules */
+
+
+button {
+  margin: 10px;
+  padding: 15px 30px;
+  font-size: 20px;
+  background-color: #3e92cc; /* Blue color */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  
+}
+
+button:hover {
+  background-color: #2c7eb8; /* Darker blue color */
+}
+
+.goback-button {
+  margin-top: 70px;
+  background-color: #ff0000;
+  color: #ffffff;
+  position: center;
+  
+}
+
+.gobacks-button{
+margin-top: 70px;
+  background-color: #ff0000;
+  color: #ffffff;
+  margin-left: 45.5%;	
+}
+
+
+
+body {
+  background-image: url("t1.jfif");
+  background-size: 160% auto;
+  background-repeat: no-repeat; 
+  height: 100vh;
+  
+}
+
+h1 {
+  color: #ffffff; /* White color */
+  font-size: 20px;
+}
+
+h2 {
+  color: #ffffff; /* Vibrant yellow color */
+  font-size: 20px;
+}
+
+p {
+  color: #ffffff; /* Dark gray color */
+  font-size: 40px;
+}
+
+@media (max-width: 600px) {
+  /* Adjust the max-width value as needed */
+  button {
+    padding: 10px 20px;
+    font-size: 18px;
+  }
+}
+
+ #resultsContainer {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    max-height: 200px;
+    overflow-y: scroll; /* Use 'scroll' instead of 'auto' */
+    scrollbar-width: thin;
+    scrollbar-color: gray black;
+    margin: 0 auto;
+    margin-top: 20px;
+    width: 50%;
+  }
+
+  /* Hide the default scrollbar */
+  #resultsContainer::-webkit-scrollbar {
+    width: 7px;
+	height: 2px;
+  }
+
+  #resultsContainer::-webkit-scrollbar-track {
+    background: black;
+  }
+
+  #resultsContainer::-webkit-scrollbar-thumb {
+    background-color: white;
+    border-radius: 5px;
+  }
+
+  .resultItem {
+    cursor: pointer;
+    padding: 5px;
+    transition: background-color 0.3s ease;
+    background-color: black;
+    margin-bottom: 5px;
+    color: white;
+    width: 150px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  .resultItem.selected {
+    background-color: white;
+    color: black;
+  }
+
+  .resultItem:hover {
+    background-color: #333;
+  }
+  
+  #familyName {
+    width: 300px; /* Adjust the width as needed */
+    padding: 5px;
+    margin-bottom: 10px;
+	text-align: center; /* Align the text in the middle */
+  }
+  
+  #parentName {
+    width: 300px; /* Adjust the width as needed */
+    padding: 5px;
+    margin-bottom: -50px;
+	text-align: center; /* Align the text in the middle */
+  }
+
+
